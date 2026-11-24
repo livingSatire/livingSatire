@@ -1,16 +1,13 @@
-## Hi there 👋
+# livingSatire
 
-<!--
-**livingSatire/livingSatire** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### About Me
+I am an individual in the United States. You can find me helping out with a few things, but mostly my own projects. When I am not programming or engaging in intellectual sparring with my peers—you can find me working my job or playing Hollow Knight. (Yes, I use the em dash. No, I am not a clanker.) I would like to note that I find that Git is annoying, and I do not make my projects into Git repos until when/if I share them.
 
-Here are some ideas to get you started:
+### Current Projects
+- XXI (A POSIX shell based Linux system toolkit)
+- Passwo7d (A small password generator)
+- Unnamed Nix project (A kickstart config for NixOS config that is not yet out)
+- livingFetch (A very small and simple fetch script that is not yet out)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Contact
+See: https://github.com/livingSatire/public-profile
