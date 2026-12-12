@@ -7,7 +7,7 @@ I am an individual in the United States. You can find me helping out with a few 
 - XXI (A POSIX shell based Linux system toolkit)
 - Passwo7d (A small password generator)
 - Unnamed Nix project (A kickstart config for NixOS config that is not yet out)
-- livingFetch (A very small and simple fetch script that is not yet out)
+- livingFetch (A very small and simple fetch script)
 
 ### Contact
 See: https://github.com/livingSatire/public-profile
