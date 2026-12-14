@@ -5,9 +5,10 @@ I am an individual in the United States. I work in Cybersecurity and Dispatch Op
 
 ### Current Projects
 - XXI (A POSIX shell based Linux system toolkit)
+- Gen2Update (A simple script to update Gentoo Linux)
+- livingFetch (A very small and simple fetch script)
 - Passwo7d (A small password generator)
 - Unnamed Nix project (A kickstart config for NixOS config that is not yet out)
-- livingFetch (A very small and simple fetch script)
 
 ### Contact
 See: https://github.com/livingSatire/public-profile
